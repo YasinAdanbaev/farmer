@@ -1,0 +1,78 @@
+class AppIcons {
+  static String backIcon = 'back_icon'.svg;
+  static String infoCircle = 'info_circle'.svg;
+  static String cancel = 'cancel_icon'.svg;
+  static String eye = 'eye'.svg;
+  static String done = 'done'.svg;
+  static String cancelOutlined = 'cancel_outlined'.svg;
+  static String faceId = 'face_id_icon'.svg;
+  static String user = 'user'.svg;
+  static String notification = 'notification'.svg;
+  static String accounts = 'accounts'.svg;
+  static String payment = 'payment'.svg;
+  static String settings = 'settings'.svg;
+  static String downloads = 'downloads'.svg;
+  static String downloadOutlined = 'download_outlined'.svg;
+  static String contact = 'contact'.svg;
+  static String deutschlandFlag = 'deutschland-flag'.svg;
+  static String nertherlandsFlag = 'netherlands-flag'.svg;
+  static String rates = 'rates'.svg;
+  static String modify = 'modify'.svg;
+  static String history = 'history'.svg;
+  static String details = 'details'.svg;
+  static String logo = 'logo'.svg;
+  static String incoming = 'incoming'.svg;
+  static String outgoing = 'outgoing'.svg;
+  static String calendar = 'calendar'.svg;
+  static String share = 'share'.svg;
+  static String pdf = 'pdf'.svg;
+  static String error = 'error_icon'.svg;
+  static String call = 'call'.svg;
+  static String whatsapp = 'whatsapp'.svg;
+  static String web = 'web'.svg;
+  static String delete = 'delete'.svg;
+  static String logout = 'logout'.svg;
+  static String copy = 'copy'.svg;
+  static String home = 'home'.svg;
+  static String pending = 'pending'.svg;
+  static String filter = 'filter'.svg;
+  static String navbarHome = 'navbar_home'.svg;
+  static String navbarStatic = 'navbar_static'.svg;
+  static String navbarCalculator = 'navbar_calculator'.svg;
+  static String navbarRecommend = 'navbar_recommend'.svg;
+  static String navbarProfile = 'navbar_profile'.svg;
+  static String nav = 'nav'.svg;
+  static String profileBonus = 'profile_bonus'.svg;
+  static String profileChat = 'profile_chat'.svg;
+  static String profileEdit = 'profile_edit'.svg;
+  static String profileInfo = 'profile_info'.svg;
+  static String profileLang = 'profile_lang'.svg;
+  static String profileQuestion = 'profile_question'.svg;
+  static String profilePassword = 'profile_password'.svg;
+  static String chevronRight = 'chevron_right'.svg;
+  static String search = 'search'.svg;
+  static String living = 'living'.svg;
+  static String food = 'food'.svg;
+  static String rent = 'rent'.svg;
+  static String health = 'health'.svg;
+  static String actionButton = 'action_button'.svg;
+  static String qrCode = 'qr_code'.svg;
+  static String rainyFlash = 'rainy_flash'.svg;
+  static String sun = 'sun'.svg;
+  static String profileAdd = 'profile_add'.svg;
+  static String profileCalculator = 'profile_calculator'.svg;
+  static String profileExit = 'profile_exit'.svg;
+  static String profileType = 'profile_type'.svg;
+
+  /// png files
+  static String visible = 'visible'.png;
+  static String invisible = 'invisible'.png;
+  static String insurance = 'insurance'.png;
+  static String consulting = 'consulting'.png;
+  static String faq = 'faq'.png;
+}
+
+extension PathProvider on String {
+  String get svg => 'assets/icons/$this.svg';
+  String get png => 'assets/icons/png/$this.png';
+}
